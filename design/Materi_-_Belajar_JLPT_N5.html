@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"secondary":"#5c5d6c","on-secondary-fixed-variant":"#454654","tertiary-fixed":"#ffdbcc","inverse-surface":"#2d2e49","text-primary":"#20213B","on-tertiary":"#ffffff","on-primary-container":"#a9a7ff","on-tertiary-container":"#fe9562","surface-container-lowest":"#ffffff","surface":"#FFFFFF","surface-dim":"#d8d7fa","tertiary":"#511c00","on-error":"#ffffff","surface-bright":"#fcf8ff","on-secondary-fixed":"#191b27","success":"#146449","secondary-fixed-dim":"#c5c5d6","outline-variant":"#c8c4d5","on-primary":"#ffffff","surface-tint":"#544fc0","on-background":"#181933","primary":"#1f108e","primary-hover":"#2E278C","surface-container":"#eeecff","inverse-on-surface":"#f2efff","surface-variant":"#e1e0ff","background":"#FAFAFE","primary-container":"#3730a3","surface-container-low":"#f5f2ff","error-surface":"#FCEBE8","tertiary-fixed-dim":"#ffb694","inverse-primary":"#c3c0ff","on-secondary-container":"#636372","surface-container-high":"#e8e6ff","outline":"#777584","on-tertiary-fixed-variant":"#7a3003","on-secondary":"#ffffff","secondary-container":"#e2e1f3","error":"#9D3327","text-muted":"#525575","success-surface":"#E7F5EE","on-tertiary-fixed":"#351000","on-surface-variant":"#464553","on-surface":"#181933","tertiary-container":"#752c00","primary-fixed":"#e2dfff","border":"#DEDEEC","primary-fixed-dim":"#c3c0ff","error-container":"#ffdad6","on-error-container":"#93000a","surface-container-highest":"#e1e0ff","secondary-fixed":"#e2dfff","on-primary-fixed":"#0f0069","on-primary-fixed-variant":"#3b35a7"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-desktop":"2rem","space-xl":"2rem","space-lg":"1.5rem","space-md":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-desktop":"1.5rem","margin":"1rem","gutter":"1rem"},"fontFamily":{"japanese-ruby":["Noto Sans JP"],"headline-md":["Bricolage Grotesque"],"label-sm":["DM Sans"],"body-lg":["DM Sans"],"headline-xl":["Bricolage Grotesque"],"headline-lg":["Bricolage Grotesque"],"body-sm":["DM Sans"],"body-md":["DM Sans"],"label-md":["DM Sans"],"headline-xl-mobile":["Bricolage Grotesque"],"label-lg":["DM Sans"],"japanese-display":["Noto Sans JP"],"japanese-body":["Noto Sans JP"]},"fontSize":{"japanese-ruby":["11px",{"lineHeight":"14px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-lg":["16px",{"lineHeight":"22px","fontWeight":"600"}],"japanese-display":["32px",{"lineHeight":"44px","fontWeight":"700"}],"japanese-body":["18px",{"lineHeight":"32px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen"><aside class="hidden lg:flex fixed left-0 top-0 h-full w-64 bg-surface z-50 flex-col py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg flex items-center gap-space-sm mb-space-lg"><img alt="Belajar JLPT N5 Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCK2r-ulatQEdRFlsBxaBZ66EuWXhsX56C5G_SwF96Wlr6S9tjqePnY_wIrxbvzKaT4HBzue2rqyF4_6NBbLoY95uUKjRMs7gB_XkANTir-1_QoBQkVaDSL6pj6OXGIcqvoefyYNpC_s3FM-1Q-VVRAo6ARKU6yeLHLDw8ZT8YEtYzdUE_yzQ-YGvSoNS6eSjg5KY4rVPhrgEHtnNtwYsg38N5DZllh3lUCGrUiOVA"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">JLPT N5</span><span class="font-label-sm text-label-sm text-text-muted">Minna no Nihongo 1</span></div></div><div class="px-space-md mb-space-md"><div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">local_fire_department</span><span class="font-label-sm text-label-sm text-primary">Target Hari ke-14</span></div><span class="font-label-sm text-label-sm font-semibold text-primary">56%</span></div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xs" data-active-classes="bg-surface-container text-primary font-semibold rounded-xl shadow-none"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="hari-ini" href="#"><span class="material-symbols-outlined text-[20px]">today</span><span>Hari Ini</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-surface-container text-primary font-semibold rounded-xl shadow-none" data-path="materi" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Materi</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="latihan" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span>Latihan</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="progres" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span>Progres</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="simulasi" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span>Simulasi</span></a></nav><div class="px-space-md pt-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-low flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="overflow-hidden flex-1"><p class="font-label-sm text-label-sm text-text-primary truncate">Pembelajar Mandiri</p><p class="font-japanese-ruby text-japanese-ruby text-text-muted truncate">がんばってください！</p></div></div></div></aside><div class="lg:pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-md lg:px-space-xl"><div class="flex items-center gap-space-sm"><div class="flex lg:hidden items-center gap-space-sm"><img alt="Belajar JLPT N5 Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCK2r-ulatQEdRFlsBxaBZ66EuWXhsX56C5G_SwF96Wlr6S9tjqePnY_wIrxbvzKaT4HBzue2rqyF4_6NBbLoY95uUKjRMs7gB_XkANTir-1_QoBQkVaDSL6pj6OXGIcqvoefyYNpC_s3FM-1Q-VVRAo6ARKU6yeLHLDw8ZT8YEtYzdUE_yzQ-YGvSoNS6eSjg5KY4rVPhrgEHtnNtwYsg38N5DZllh3lUCGrUiOVA"/><span class="font-headline-md text-headline-md tracking-tight text-primary">JLPT N5</span></div><div class="hidden lg:flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px]">auto_stories</span><span>Kurikulum: Minna no Nihongo I (Bab 1 - 25)</span></div></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px]">school</span><span>JLPT N5 Target: Juli</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 w-full pt-16 pb-20 lg:pb-space-xl bg-background"><div class="flex flex-col w-full">
+<div class="w-full px-space-md lg:px-space-xl py-space-md lg:py-space-lg max-w-[1240px] mx-auto space-y-space-lg">
+<!-- Top Editorial Header & Search Bento -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-xs">
+<div class="space-y-space-xs">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span>Silabus Dasar JLPT N5</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">Materi per bab</h1>
+<p class="font-body-md text-body-md text-text-muted">Pilih bab Minna no Nihongo 1 yang sedang kamu pelajari.</p>
+</div>
+<!-- Quick Progress Pill & Stat -->
+<div class="flex items-center gap-space-md p-space-sm bg-surface rounded-xl shadow-sm shrink-0">
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-text-muted">Progres Silabus</span>
+<span class="font-headline-md text-headline-md text-primary leading-tight">6 / 25 Bab</span>
+</div>
+<div class="relative w-11 h-11 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="24, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-label-sm text-[10px] font-bold text-primary">24%</span>
+</div>
+</div>
+</div>
+<!-- Search & Filter Bar -->
+<div class="bg-surface rounded-xl p-space-md shadow-sm space-y-space-sm">
+<div class="flex flex-col sm:flex-row items-center gap-space-sm">
+<div class="relative flex-1 w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-muted text-[20px]">search</span>
+<input class="w-full pl-10 pr-space-md py-2.5 bg-surface-bright rounded-xl text-text-primary placeholder:text-text-muted font-body-sm text-body-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all" id="chapterSearchInput" placeholder="Cari nomor bab atau topik..." type="text"/>
+</div>
+<div class="flex items-center gap-space-xs overflow-x-auto w-full sm:w-auto pb-1 sm:pb-0 scrollbar-none">
+<button class="filter-btn active shrink-0 px-space-md py-2 rounded-xl bg-surface-container text-primary font-label-md text-label-md transition-all">Semua bab</button>
+<button class="filter-btn shrink-0 px-space-md py-2 rounded-xl bg-surface-bright text-text-muted hover:text-text-primary font-label-md text-label-md transition-all">Sedang dipelajari</button>
+<button class="filter-btn shrink-0 px-space-md py-2 rounded-xl bg-surface-bright text-text-muted hover:text-text-primary font-label-md text-label-md transition-all">Selesai</button>
+<button class="filter-btn shrink-0 px-space-md py-2 rounded-xl bg-surface-bright text-text-muted hover:text-text-primary font-label-md text-label-md transition-all">Belum dibuka</button>
+</div>
+</div>
+</div>
+<!-- Rincian Utama Bab 6 (Bespoke Editorial Focus Unit) -->
+<section class="relative bg-surface rounded-xl shadow-md overflow-hidden p-space-md lg:p-space-xl space-y-space-lg">
+<div class="absolute -right-8 -top-10 select-none pointer-events-none opacity-5">
+<span class="font-japanese-display text-[160px] leading-none text-primary" lang="ja">第六課</span>
+</div>
+<!-- Chapter Header Meta -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-space-xs max-w-2xl">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+              Sedang dipelajari
+            </span>
+<span class="text-text-muted font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+              20 menit
+            </span>
+<span class="text-text-muted font-body-sm text-body-sm">• Target N5 Aplikatif</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">
+            Bab 6. Objek, tempat kegiatan, dan ajakan
+          </h2>
+<p class="font-body-md text-body-md text-text-muted">
+            Di bab ini, kamu berlatih memakai <span class="font-bold text-primary px-1.5 py-0.5 rounded bg-surface-container font-japanese-body" lang="ja">を</span> untuk objek dan <span class="font-bold text-primary px-1.5 py-0.5 rounded bg-surface-container font-japanese-body" lang="ja">で</span> untuk tempat kegiatan.
+          </p>
+</div>
+<!-- PDF & Book References -->
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-xs bg-surface-bright p-space-sm rounded-xl shrink-0">
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">menu_book</span>
+<span>Buku paket, <strong class="text-text-primary font-medium">halaman PDF 52</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">school</span>
+<span>Materi kelas, <strong class="text-text-primary font-medium">halaman PDF 18</strong></span>
+</div>
+</div>
+</div>
+<!-- Core Content Grid (Grammar, Examples, Vocab, Kanji) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Left: Grammar Patterns & Example Showcase (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Key Grammar Card -->
+<div class="bg-surface-bright rounded-xl p-space-md space-y-space-md flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Pola Kalimat Utama</h3>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted">3 Rumus Kunci</span>
+</div>
+<div class="space-y-space-sm">
+<!-- Rumus 1 -->
+<div class="p-space-sm bg-surface rounded-xl shadow-sm space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Pola 1 • Partikel Objek (を)</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">たいしょう</span>
+</div>
+<p class="font-label-lg text-label-lg text-text-primary">
+                  [Kata Benda] <span class="text-primary font-bold">を</span> [Kata Kerja bentuk ます]
+                </p>
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_right</span>
+<span class="font-japanese-body font-medium text-text-primary" lang="ja">ごはんを 食べます</span>
+<span>(Makan nasi)</span>
+</div>
+</div>
+<!-- Rumus 2 -->
+<div class="p-space-sm bg-surface rounded-xl shadow-sm space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Pola 2 • Partikel Tempat Beraksi (で)</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">ばしょ</span>
+</div>
+<p class="font-label-lg text-label-lg text-text-primary">
+                  [Tempat] <span class="text-primary font-bold">で</span> [Kata Kerja]
+                </p>
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_right</span>
+<span class="font-japanese-body font-medium text-text-primary" lang="ja">レストランで 食べます</span>
+<span>(Makan di restoran)</span>
+</div>
+</div>
+<!-- Rumus 3 -->
+<div class="p-space-sm bg-surface rounded-xl shadow-sm space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Pola 3 • Ajakan &amp; Penawaran</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">さそい</span>
+</div>
+<p class="font-label-lg text-label-lg text-text-primary">
+                  [Kata Kerja] <span class="text-primary font-bold">ませんか</span> / <span class="text-primary font-bold">ましょうか</span>
+</p>
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary">arrow_right</span>
+<span class="font-japanese-body font-medium text-text-primary" lang="ja">いっしょに 行きませんか</span>
+<span>(Mau pergi bersama?)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Full Sentence Audio Context -->
+<div class="p-space-md bg-surface-container rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">Contoh Kalimat Terapan</span>
+<p class="font-japanese-display text-[22px] text-text-primary font-medium tracking-wide leading-snug" lang="ja">
+                「わたしは 図書館で 本を 読みます。」
+              </p>
+<p class="font-body-md text-body-md text-text-muted italic">
+                (Saya membaca buku di perpustakaan.)
+              </p>
+</div>
+<button class="shrink-0 inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-xl bg-surface text-primary font-label-md text-label-md shadow-sm hover:bg-surface-bright active:scale-95 transition-all" onclick="playDemoAudio()">
+<span class="material-symbols-outlined text-[20px]" id="audioIcon">volume_up</span>
+<span id="audioText">Dengarkan Audio</span>
+</button>
+</div>
+</div>
+<!-- Right: Vocabulary & Essential Kanji Bento (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Vocabulary Focus -->
+<div class="bg-surface-bright rounded-xl p-space-md space-y-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">translate</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Kosakata Prioritas</h3>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted">7 Kata</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">ごはん</span>
+<span class="font-label-sm text-label-sm text-text-muted">nasi / makanan</span>
+</div>
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">パン</span>
+<span class="font-label-sm text-label-sm text-text-muted">roti</span>
+</div>
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">みず</span>
+<span class="font-label-sm text-label-sm text-text-muted">air</span>
+</div>
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">たべます</span>
+<span class="font-label-sm text-label-sm text-text-muted">makan</span>
+</div>
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">のみます</span>
+<span class="font-label-sm text-label-sm text-text-muted">minum</span>
+</div>
+<div class="p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex flex-col">
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">みます</span>
+<span class="font-label-sm text-label-sm text-text-muted">melihat</span>
+</div>
+<div class="col-span-2 p-space-xs px-space-sm bg-surface rounded-lg shadow-sm flex items-center justify-between">
+<div>
+<span class="font-japanese-body text-japanese-body font-medium text-text-primary" lang="ja">としょかん</span>
+<span class="font-label-sm text-label-sm text-text-muted ml-2">perpustakaan</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-text-muted">local_library</span>
+</div>
+</div>
+</div>
+<!-- Target Kanji for Bab 6 -->
+<div class="bg-surface-bright rounded-xl p-space-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">edit_note</span>
+<h3 class="font-headline-md text-headline-md text-text-primary">Kanji Penting Bab 6</h3>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted">N5 Level</span>
+</div>
+<div class="grid grid-cols-4 gap-space-xs">
+<div class="p-space-sm bg-surface rounded-xl text-center shadow-sm hover:bg-surface-container transition-colors group cursor-pointer">
+<span class="font-japanese-display text-japanese-display text-primary block leading-none mb-1 group-hover:scale-110 transition-transform" lang="ja">食</span>
+<span class="font-label-sm text-[11px] text-text-muted block">makan</span>
+</div>
+<div class="p-space-sm bg-surface rounded-xl text-center shadow-sm hover:bg-surface-container transition-colors group cursor-pointer">
+<span class="font-japanese-display text-japanese-display text-primary block leading-none mb-1 group-hover:scale-110 transition-transform" lang="ja">飲</span>
+<span class="font-label-sm text-[11px] text-text-muted block">minum</span>
+</div>
+<div class="p-space-sm bg-surface rounded-xl text-center shadow-sm hover:bg-surface-container transition-colors group cursor-pointer">
+<span class="font-japanese-display text-japanese-display text-primary block leading-none mb-1 group-hover:scale-110 transition-transform" lang="ja">見</span>
+<span class="font-label-sm text-[11px] text-text-muted block">melihat</span>
+</div>
+<div class="p-space-sm bg-surface rounded-xl text-center shadow-sm hover:bg-surface-container transition-colors group cursor-pointer">
+<span class="font-japanese-display text-japanese-display text-primary block leading-none mb-1 group-hover:scale-110 transition-transform" lang="ja">本</span>
+<span class="font-label-sm text-[11px] text-text-muted block">buku</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Footer and Quick Nav -->
+<div class="pt-space-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Inter-chapter Previous/Next -->
+<div class="flex items-center gap-space-xs w-full md:w-auto justify-between md:justify-start">
+<button class="inline-flex items-center gap-1 px-space-md py-2.5 rounded-xl bg-surface-bright hover:bg-surface-container text-text-primary font-label-md text-label-md transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Buka Bab 5</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-md py-2.5 rounded-xl bg-surface-bright hover:bg-surface-container text-text-primary font-label-md text-label-md transition-all active:scale-95">
+<span>Buka Bab 7</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Primary Actions -->
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<button class="flex-1 md:flex-none px-space-md py-3 rounded-xl bg-surface-container text-primary hover:bg-surface-variant font-label-md text-label-md transition-all">
+            Lihat semua kosakata
+          </button>
+<button class="flex-1 md:flex-none inline-flex items-center justify-center gap-space-xs px-space-lg py-3 rounded-xl bg-primary text-on-primary hover:bg-primary-hover font-label-md text-label-md shadow-sm active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">quiz</span>
+<span>Mulai kuis bab</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Visual Divider & Section Title for All Chapters -->
+<div class="pt-space-md space-y-space-xs">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Katalog Bab (1 - 25)</h2>
+<p class="font-body-sm text-body-sm text-text-muted">Akses cepat seluruh materi Minna no Nihongo I</p>
+</div>
+<div class="flex items-center gap-space-sm text-label-sm text-label-sm text-text-muted">
+<span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-success"></span> Selesai (5)</span>
+<span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary"></span> Aktif (1)</span>
+<span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-outline-variant"></span> Terkunci (19)</span>
+</div>
+</div>
+</div>
+<!-- Chapter Grid (Bab 1 to Bab 25) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-md" id="chapterCardsContainer">
+<!-- Bab 1 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm" data-status="selesai" data-title="bab 1 perkenalan dan salam">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-success-surface text-success flex items-center justify-center font-headline-md text-headline-md">1</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 1</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">じこしょうかい</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-success-surface text-success font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Selesai
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Perkenalan dan salam</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Pola 〜は〜です, partikel か untuk bertanya, dan salam dasar sehari-hari.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>62 Kosakata • 8 Kanji</span>
+<span class="material-symbols-outlined text-[18px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Bab 2 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm" data-status="selesai" data-title="bab 2 kata tunjuk benda kore sore are">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-success-surface text-success flex items-center justify-center font-headline-md text-headline-md">2</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 2</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">しじし</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-success-surface text-success font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Selesai
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Kata tunjuk benda これ, それ, あれ</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Menunjukkan kepemilikan dan benda: この, その, あの serta partikel の.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>48 Kosakata • 6 Kanji</span>
+<span class="material-symbols-outlined text-[18px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Bab 3 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm" data-status="selesai" data-title="bab 3 tempat dan arah koko soko asoko">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-success-surface text-success flex items-center justify-center font-headline-md text-headline-md">3</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 3</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">ばしょ</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-success-surface text-success font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Selesai
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Tempat dan arah ここ, そこ, あそこ</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Menanyakan letak fasilitas gedung, harga barang (いくら), dan negara asal.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>55 Kosakata • 8 Kanji</span>
+<span class="material-symbols-outlined text-[18px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Bab 4 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm" data-status="selesai" data-title="bab 4 jam waktu dan verba lampau">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-success-surface text-success flex items-center justify-center font-headline-md text-headline-md">4</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 4</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">じかん</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-success-surface text-success font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Selesai
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Jam, waktu, dan verba lampau</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Menyatakan waktu 〜時〜分, partikel から・まで, verba bentuk 〜ました / ませんでした.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>60 Kosakata • 12 Kanji</span>
+<span class="material-symbols-outlined text-[18px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Bab 5 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm" data-status="selesai" data-title="bab 5 perjalanan dan transportasi he de">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-success-surface text-success flex items-center justify-center font-headline-md text-headline-md">5</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 5</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">いどう</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-success-surface text-success font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Selesai
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Perjalanan dan transportasi へ, で</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Kata kerja perpindahan 行きます, 来ます, 帰ります bersama kendaraan dan teman (と).</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>50 Kosakata • 10 Kanji</span>
+<span class="material-symbols-outlined text-[18px] text-primary">arrow_forward</span>
+</div>
+</div>
+<!-- Bab 6 (Card Representation in catalog) -->
+<div class="chapter-card bg-surface-container rounded-xl p-space-md shadow-sm transition-all space-y-space-sm" data-status="sedang dipelajari" data-title="bab 6 objek tempat kegiatan dan ajakan wo de">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-headline-md text-headline-md">6</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold block">Bab 6 • Aktif</span>
+<span class="font-japanese-ruby text-japanese-ruby text-primary" lang="ja">こうどう</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface text-primary font-label-sm text-[11px] font-semibold shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+            Sedang dipelajari
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary font-semibold line-clamp-1">Objek, tempat kegiatan, dan ajakan</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Pemakaian partikel を untuk objek langsung dan で untuk tempat kegiatan beraksi.</p>
+<div class="pt-space-xs flex items-center justify-between text-primary font-label-md text-label-md">
+<span>Sedang dibuka di atas</span>
+<span class="material-symbols-outlined text-[18px]">north</span>
+</div>
+</div>
+<!-- Bab 7 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 7 alat dan memberi menerima de agemasu">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">7</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 7</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">じゅじゅ</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Alat dan memberi/menerima で, あげます</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Penggunaan sarana/alat (スプーンで), serta transaksi memberi dan menerima hadiah.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>52 Kosakata • 8 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 8 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 8 kata sifat i dan na">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">8</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 8</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">けいようし</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Kata sifat い dan な</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Deskripsi kondisi dan karakteristik objek serta bentuk negatif kata sifat.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>46 Kosakata • 10 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 9 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 9 kesukaan kemampuan dan alasan ga kara">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">9</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 9</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">すき・じょうず</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Kesukaan, kemampuan, dan alasan が, から</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Menyatakan suka/tidak suka (すき), mengerti (わかります), dan alasan penjelas.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>44 Kosakata • 8 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 10 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 10 keberadaan makhluk hidup dan benda arimasu imasu">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">10</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 10</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">そんざい</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Keberadaan makhluk &amp; benda (います・あります)</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Posisi tata letak (うえ, した, まえ, うしろ, なか) dan deskripsi ruangan.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>49 Kosakata • 12 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 11 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 11 kata bantu bilangan dan jangka waktu">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">11</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 11</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">じょすうし</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Kata bantu bilangan &amp; durasi waktu</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Penghitungan benda ひとつ, ふたつ, orang にん, dan frekuensi per periode.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>58 Kosakata • 6 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 12 -->
+<div class="chapter-card bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all space-y-space-sm opacity-85" data-status="belum dibuka" data-title="bab 12 komparasi dan bentuk lampau kata sifat">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-8 h-8 rounded-lg bg-surface-bright text-text-muted flex items-center justify-center font-headline-md text-headline-md">12</span>
+<div>
+<span class="font-label-sm text-label-sm text-text-muted block">Bab 12</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted" lang="ja">ひかく</span>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-bright text-text-muted font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+            Belum dibuka
+          </span>
+</div>
+<p class="font-label-md text-label-md text-text-primary line-clamp-1">Perbandingan dan superlatif (より・ほう)</p>
+<p class="font-body-sm text-body-sm text-text-muted line-clamp-2">Pola 〜のほうが〜, pemilihan terbaik いちばん, serta musim dan cuaca.</p>
+<div class="pt-space-xs flex items-center justify-between text-text-muted font-label-sm text-label-sm">
+<span>42 Kosakata • 10 Kanji</span>
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+</div>
+<!-- Bab 13 - 25 Summary Overview Batch Container -->
+<div class="col-span-1 sm:col-span-2 lg:col-span-3 bg-surface rounded-xl p-space-md lg:p-space-lg shadow-sm space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div>
+<h3 class="font-headline-md text-headline-md text-text-primary">Bab Lanjutan (Bab 13 s.d. Bab 25)</h3>
+<p class="font-body-sm text-body-sm text-text-muted">Kurikulum tata bahasa tingkat lanjut untuk kelulusan penuh JLPT N5</p>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-surface-bright text-text-muted font-label-sm text-label-sm w-fit">
+            13 Bab Menunggu
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 13</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Keinginan (たい・ほしい)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 14</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Bentuk Te &amp; Permohonan (てください)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 15</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Izin &amp; Larangan (てもいい・てはいけません)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 16</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Urutan Aksi (てから) &amp; Ciri Fisik</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 17</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Bentuk Negatif Nai (ないでください)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 18</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Bentuk Kamus (Jisho-kei) &amp; Hobi</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 19</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Bentuk Ta &amp; Pengalaman (たことがあります)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 20</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Bentuk Biasa / Informal (Futsuukei)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 21</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Pendapat &amp; Kutipan (とおもいます・といいました)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 22</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Klausa Modifikasi Kata Benda</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 23</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Waktu &amp; Syarat Alamiah (とき・と)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 24</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Pemberian Jasa (くれます・あげます・もらいます)</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">lock</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-bright hover:bg-surface-container transition-colors flex items-center justify-between md:col-span-2 lg:col-span-3">
+<div class="min-w-0 pr-2">
+<span class="font-label-sm text-label-sm text-text-muted">Bab 25 • Bab Penutup Minna no Nihongo 1</span>
+<p class="font-label-md text-label-md text-text-primary truncate">Pengandaian (たら・ても) &amp; Evaluasi Final Level N5</p>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[18px]">workspace_premium</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Motivational Learning Tip Banner -->
+<div class="p-space-md lg:p-space-lg rounded-xl bg-surface-bright flex flex-col md:flex-row items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">lightbulb</span>
+</div>
+<div class="space-y-0.5 flex-1">
+<h4 class="font-headline-md text-headline-md text-text-primary">Tips Belajar Bab 6</h4>
+<p class="font-body-sm text-body-sm text-text-muted">
+          Jangan tertukar antara partikel <strong class="text-text-primary font-medium">で</strong> (tempat terjadinya kegiatan, misal: <span class="font-japanese-body" lang="ja">としょかんでべんきょうします</span>) dan <strong class="text-text-primary font-medium">に</strong> (tempat keberadaan statis di Bab 10). Praktikkan membaca lantang kalimat contoh di atas minimal 3 kali.
+        </p>
+</div>
+<button class="shrink-0 px-space-md py-2 rounded-xl bg-surface text-primary font-label-md text-label-md shadow-sm hover:bg-surface-container transition-colors">
+        Buka Catatan Tata Bahasa
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Filter logic
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.chapter-card');
+  const searchInput = document.getElementById('chapterSearchInput');
+
+  let activeFilter = 'semua bab';
+  let searchTerm = '';
+
+  function applyFilters() {
+    cards.forEach(card => {
+      const cardStatus = (card.getAttribute('data-status') || '').toLowerCase();
+      const cardTitle = (card.getAttribute('data-title') || '').toLowerCase();
+
+      const matchesFilter = (activeFilter === 'semua bab') || (cardStatus === activeFilter);
+      const matchesSearch = cardTitle.includes(searchTerm);
+
+      if (matchesFilter && matchesSearch) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  }
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => {
+        b.classList.remove('bg-surface-container', 'text-primary', 'font-semibold');
+        b.classList.add('bg-surface-bright', 'text-text-muted');
+      });
+      btn.classList.add('bg-surface-container', 'text-primary', 'font-semibold');
+      btn.classList.remove('bg-surface-bright', 'text-text-muted');
+
+      activeFilter = btn.textContent.trim().toLowerCase();
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', (e) => {
+    searchTerm = e.target.value.trim().toLowerCase();
+    applyFilters();
+  });
+
+  // Simple simulated audio play interaction
+  let isPlaying = false;
+  function playDemoAudio() {
+    const icon = document.getElementById('audioIcon');
+    const text = document.getElementById('audioText');
+    if (!isPlaying) {
+      isPlaying = true;
+      icon.textContent = 'pause';
+      text.textContent = 'Memutar contoh...';
+      setTimeout(() => {
+        isPlaying = false;
+        icon.textContent = 'volume_up';
+        text.textContent = 'Dengarkan Audio';
+      }, 2400);
+    } else {
+      isPlaying = false;
+      icon.textContent = 'volume_up';
+      text.textContent = 'Dengarkan Audio';
+    }
+  }
+</script></main></div><nav class="lg:hidden fixed bottom-0 left-0 right-0 h-16 bg-surface/95 backdrop-blur-xl z-50 flex items-center justify-around px-space-xs shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="hari-ini" href="#"><span class="material-symbols-outlined text-[20px]">today</span><span>Hari Ini</span></a><a aria-current="page" class="flex flex-col items-center justify-center flex-1 h-full py-1 transition-colors bg-surface-container text-primary font-semibold" data-path="materi" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Materi</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="latihan" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span>Latihan</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="progres" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span>Progres</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="simulasi" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span>Simulasi</span></a></nav></body></html>

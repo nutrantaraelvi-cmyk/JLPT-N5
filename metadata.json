@@ -1,0 +1,6 @@
+{
+  "name": "Belajar JLPT N5",
+  "description": "Aplikasi belajar mandiri bahasa Jepang JLPT N5 berbasis kurikulum Minna no Nihongo I (Bab 1-25) lengkap dengan materi, latihan interaktif, pelacak progres, dan simulasi ujian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

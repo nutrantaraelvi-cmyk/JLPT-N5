@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"secondary":"#5c5d6c","on-secondary-fixed-variant":"#454654","tertiary-fixed":"#ffdbcc","inverse-surface":"#2d2e49","text-primary":"#20213B","on-tertiary":"#ffffff","on-primary-container":"#a9a7ff","on-tertiary-container":"#fe9562","surface-container-lowest":"#ffffff","surface":"#FFFFFF","surface-dim":"#d8d7fa","tertiary":"#511c00","on-error":"#ffffff","surface-bright":"#fcf8ff","on-secondary-fixed":"#191b27","success":"#146449","secondary-fixed-dim":"#c5c5d6","outline-variant":"#c8c4d5","on-primary":"#ffffff","surface-tint":"#544fc0","on-background":"#181933","primary":"#1f108e","primary-hover":"#2E278C","surface-container":"#eeecff","inverse-on-surface":"#f2efff","surface-variant":"#e1e0ff","background":"#FAFAFE","primary-container":"#3730a3","surface-container-low":"#f5f2ff","error-surface":"#FCEBE8","tertiary-fixed-dim":"#ffb694","inverse-primary":"#c3c0ff","on-secondary-container":"#636372","surface-container-high":"#e8e6ff","outline":"#777584","on-tertiary-fixed-variant":"#7a3003","on-secondary":"#ffffff","secondary-container":"#e2e1f3","error":"#9D3327","text-muted":"#525575","success-surface":"#E7F5EE","on-tertiary-fixed":"#351000","on-surface-variant":"#464553","on-surface":"#181933","tertiary-container":"#752c00","primary-fixed":"#e2dfff","border":"#DEDEEC","primary-fixed-dim":"#c3c0ff","error-container":"#ffdad6","on-error-container":"#93000a","surface-container-highest":"#e1e0ff","secondary-fixed":"#e2dfff","on-primary-fixed":"#0f0069","on-primary-fixed-variant":"#3b35a7"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-desktop":"2rem","space-xl":"2rem","space-lg":"1.5rem","space-md":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-desktop":"1.5rem","margin":"1rem","gutter":"1rem"},"fontFamily":{"japanese-ruby":["Noto Sans JP"],"headline-md":["Bricolage Grotesque"],"label-sm":["DM Sans"],"body-lg":["DM Sans"],"headline-xl":["Bricolage Grotesque"],"headline-lg":["Bricolage Grotesque"],"body-sm":["DM Sans"],"body-md":["DM Sans"],"label-md":["DM Sans"],"headline-xl-mobile":["Bricolage Grotesque"],"label-lg":["DM Sans"],"japanese-display":["Noto Sans JP"],"japanese-body":["Noto Sans JP"]},"fontSize":{"japanese-ruby":["11px",{"lineHeight":"14px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-lg":["16px",{"lineHeight":"22px","fontWeight":"600"}],"japanese-display":["32px",{"lineHeight":"44px","fontWeight":"700"}],"japanese-body":["18px",{"lineHeight":"32px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen"><aside class="hidden lg:flex fixed left-0 top-0 h-full w-64 bg-surface z-50 flex-col py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="px-space-lg flex items-center gap-space-sm mb-space-lg"><img alt="Belajar JLPT N5 Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCK2r-ulatQEdRFlsBxaBZ66EuWXhsX56C5G_SwF96Wlr6S9tjqePnY_wIrxbvzKaT4HBzue2rqyF4_6NBbLoY95uUKjRMs7gB_XkANTir-1_QoBQkVaDSL6pj6OXGIcqvoefyYNpC_s3FM-1Q-VVRAo6ARKU6yeLHLDw8ZT8YEtYzdUE_yzQ-YGvSoNS6eSjg5KY4rVPhrgEHtnNtwYsg38N5DZllh3lUCGrUiOVA"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">JLPT N5</span><span class="font-label-sm text-label-sm text-text-muted">Minna no Nihongo 1</span></div></div><div class="px-space-md mb-space-md"><div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">local_fire_department</span><span class="font-label-sm text-label-sm text-primary">Target Hari ke-14</span></div><span class="font-label-sm text-label-sm font-semibold text-primary">56%</span></div></div><nav class="flex-1 px-space-sm flex flex-col gap-space-xs" data-active-classes="bg-surface-container text-primary font-semibold rounded-xl shadow-none"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="hari-ini" href="#"><span class="material-symbols-outlined text-[20px]">today</span><span>Hari Ini</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="materi" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Materi</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="latihan" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span>Latihan</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="progres" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span>Progres</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-surface-container text-primary font-semibold rounded-xl shadow-none" data-path="simulasi" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span>Simulasi</span></a></nav><div class="px-space-md pt-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-low flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="overflow-hidden flex-1"><p class="font-label-sm text-label-sm text-text-primary truncate">Pembelajar Mandiri</p><p class="font-japanese-ruby text-japanese-ruby text-text-muted truncate">がんばってください！</p></div></div></div></aside><div class="lg:pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-md lg:px-space-xl"><div class="flex items-center gap-space-sm"><div class="flex lg:hidden items-center gap-space-sm"><img alt="Belajar JLPT N5 Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCK2r-ulatQEdRFlsBxaBZ66EuWXhsX56C5G_SwF96Wlr6S9tjqePnY_wIrxbvzKaT4HBzue2rqyF4_6NBbLoY95uUKjRMs7gB_XkANTir-1_QoBQkVaDSL6pj6OXGIcqvoefyYNpC_s3FM-1Q-VVRAo6ARKU6yeLHLDw8ZT8YEtYzdUE_yzQ-YGvSoNS6eSjg5KY4rVPhrgEHtnNtwYsg38N5DZllh3lUCGrUiOVA"/><span class="font-headline-md text-headline-md tracking-tight text-primary">JLPT N5</span></div><div class="hidden lg:flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm"><span class="material-symbols-outlined text-[18px]">auto_stories</span><span>Kurikulum: Minna no Nihongo I (Bab 1 - 25)</span></div></div><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container text-primary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px]">school</span><span>JLPT N5 Target: Juli</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 w-full pt-16 pb-20 lg:pb-space-xl bg-background"><div class="flex flex-col w-full">
+<div class="max-w-[1200px] w-full mx-auto px-margin md:px-margin-desktop py-space-md lg:py-space-lg flex flex-col gap-space-xl">
+<!-- Top Stage / Mode Picker Section -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm w-fit">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>Simulasi Ujian Resmi Standar JLPT N5</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">Coba ujian dengan timer</h1>
+<p class="font-body-md text-body-md text-text-muted">Pilih satu bagian atau kerjakan simulasi lengkap dalam sekali duduk.</p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto bg-surface-container-low px-space-md py-space-sm rounded-xl">
+<span class="material-symbols-outlined text-primary text-[22px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-text-primary">Format JEES / Japan Foundation</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted">本番と同じ時間配分</span>
+</div>
+</div>
+</div>
+<!-- Mode Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Mode 1: Kosakata -->
+<div class="bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer border-2 border-transparent hover:border-primary/20">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center font-japanese-display text-[18px]">
+                語
+              </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Bagian 1</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-text-primary">Kosakata</h3>
+<p class="font-japanese-ruby text-japanese-ruby text-text-muted">文字・語彙 (Moji / Goi)</p>
+</div>
+<div class="flex items-center gap-space-md text-text-muted font-body-sm text-body-sm pt-space-xs">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">timer</span> 20 menit
+              </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span> 25 soal
+              </span>
+</div>
+</div>
+<button class="mt-space-lg w-full h-[44px] rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span>Pilih bagian ini</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Mode 2: Tata Bahasa dan Membaca -->
+<div class="bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer border-2 border-transparent hover:border-primary/20">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center font-japanese-display text-[18px]">
+                文
+              </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Bagian 2</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-text-primary leading-tight">Tata Bahasa dan Membaca</h3>
+<p class="font-japanese-ruby text-japanese-ruby text-text-muted">文法・読解 (Bunpou / Dokkai)</p>
+</div>
+<div class="flex items-center gap-space-md text-text-muted font-body-sm text-body-sm pt-space-xs">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">timer</span> 40 menit
+              </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">format_list_bulleted</span> 30 soal
+              </span>
+</div>
+</div>
+<button class="mt-space-lg w-full h-[44px] rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span>Pilih bagian ini</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Mode 3: Menyimak -->
+<div class="bg-surface rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between group cursor-pointer border-2 border-transparent hover:border-primary/20">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center font-japanese-display text-[18px]">
+                聴
+              </span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm">Bagian 3</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-text-primary">Menyimak</h3>
+<p class="font-japanese-ruby text-japanese-ruby text-text-muted">聴解 (Choukai)</p>
+</div>
+<div class="flex items-center gap-space-md text-text-muted font-body-sm text-body-sm pt-space-xs">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">timer</span> 30 menit
+              </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">headphones</span> 20 soal
+              </span>
+</div>
+</div>
+<button class="mt-space-lg w-full h-[44px] rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span>Pilih bagian ini</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Mode 4: Paket Penuh (Featured) -->
+<div class="bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-xl p-space-md shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-white/10 blur-xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm relative z-10">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-0.5 rounded-full bg-white/20 text-on-primary font-label-sm text-label-sm backdrop-blur-sm">Rekomendasi</span>
+<span class="material-symbols-outlined text-tertiary-fixed text-[24px]">workspace_premium</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-primary">Paket Penuh</h3>
+<p class="font-body-sm text-body-sm text-surface-container-high">Simulasi lengkap, 90 menit pengerjaan</p>
+</div>
+<div class="flex flex-col gap-1 text-on-primary/90 font-label-sm text-label-sm pt-space-xs">
+<span>• Total 75 butir soal N5</span>
+<span>• Jeda antar sesi otomatis</span>
+<span>• Penilaian skala skor 180</span>
+</div>
+</div>
+<button class="mt-space-lg w-full h-[44px] rounded-xl bg-surface text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-surface-bright active:scale-[0.98] transition-all relative z-10 shadow-sm">
+<span>Pilih simulasi lengkap</span>
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</button>
+</div>
+</div>
+<!-- Kotak Persiapan Sebelum Mulai -->
+<div class="bg-surface rounded-xl p-space-md lg:p-space-lg shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md max-w-3xl">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">info</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<h4 class="font-label-lg text-label-lg text-text-primary">Instruksi Penting</h4>
+<p class="font-body-md text-body-md text-text-muted leading-relaxed">
+              Sebelum mulai: Siapkan waktu dan cek audio jika sesi ini mencakup bagian menyimak. Pembahasan bisa kamu lihat setelah selesai.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto shrink-0">
+<button class="flex-1 md:flex-initial h-[44px] px-space-md rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-surface-container-high transition-colors" id="btnAudioTest" onclick="toggleAudioTest()">
+<span class="material-symbols-outlined text-[20px]" id="audioIcon">volume_up</span>
+<span id="audioLabel">Cek audio</span>
+</button>
+<button class="flex-1 md:flex-initial h-[44px] px-space-lg rounded-xl bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary-hover active:scale-[0.98] transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+<span>Mulai simulasi</span>
+</button>
+</div>
+</div>
+</section>
+<!-- SECTION: Simulation In-Action (Active Exam Mode) -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-text-primary uppercase tracking-wider">Sedang Berlangsung</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Bagian: Tata Bahasa dan Membaca (文法・読解)</span>
+</div>
+<!-- Live Exam Stage Canvas -->
+<div class="bg-surface rounded-2xl shadow-md p-space-md lg:p-space-xl flex flex-col gap-space-lg">
+<!-- Header Mode Ujian Aktif -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pb-space-md bg-surface">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-md py-1.5 rounded-xl bg-surface-container text-primary font-label-lg text-label-lg">
+              Soal 4 dari 25
+            </span>
+<span class="font-body-sm text-body-sm text-text-muted hidden sm:inline">Pola Kalimat Dasar (~ni ikimasu)</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<!-- Timer Badge with pulsing icon -->
+<div class="flex items-center gap-space-xs px-space-md py-1.5 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-sm">
+<span class="material-symbols-outlined text-[20px] animate-spin" style="animation-duration: 6s;">timer</span>
+<span id="activeTimer">Sisa waktu 18:42</span>
+</div>
+<!-- Tandai Soal Button -->
+<button class="h-[44px] px-space-md rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-surface-container-high transition-all" id="bookmarkBtn" onclick="toggleBookmark()">
+<span class="material-symbols-outlined text-[20px]" id="bmIcon">bookmark_border</span>
+<span>Tandai soal</span>
+</button>
+</div>
+</div>
+<!-- Progress Bar Indicator -->
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-300" style="width: 16%;"></div>
+</div>
+<!-- Reading & Question Column (Dedicated 680px container for optimal reading) -->
+<div class="max-w-[680px] w-full mx-auto flex flex-col gap-space-lg py-space-sm">
+<!-- Context / Text Box -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase">Mondai 1: Lengkapi Kalimat Berikut</span>
+<div class="py-space-md text-center md:text-left">
+<p class="font-japanese-display text-japanese-display text-text-primary tracking-wide leading-relaxed">
+                あした 友だちと えいがを <span class="inline-block px-4 py-1 mx-1 rounded bg-surface-container text-primary font-bold">____</span> に 行きます。
+              </p>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted italic">
+              Petunjuk: Pilih bentuk kata kerja yang tepat untuk menyatakan tujuan kepergian.
+            </p>
+</div>
+<!-- Answer Option Cards -->
+<div class="flex flex-col gap-space-sm" id="quizOptions">
+<!-- Option 1 -->
+<button class="quiz-tile w-full min-h-[56px] px-space-md py-space-sm rounded-xl bg-surface hover:bg-surface-container text-left flex items-center justify-between transition-all group shadow-sm" onclick="selectOption(this)">
+<div class="flex items-center gap-space-md">
+<span class="w-8 h-8 rounded-full bg-surface-container group-hover:bg-primary group-hover:text-on-primary text-primary font-label-md text-label-md flex items-center justify-center shrink-0 transition-colors">1</span>
+<span class="font-japanese-body text-japanese-body text-text-primary font-medium">見る</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Bentuk kamus (Jishokei)</span>
+</button>
+<!-- Option 2 (Correct State Candidate) -->
+<button class="quiz-tile selected w-full min-h-[56px] px-space-md py-space-sm rounded-xl bg-surface-container text-primary text-left flex items-center justify-between transition-all group shadow-sm ring-2 ring-primary" onclick="selectOption(this)">
+<div class="flex items-center gap-space-md">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center shrink-0 transition-colors">2</span>
+<span class="font-japanese-body text-japanese-body text-primary font-semibold">見</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Dipilih
+              </span>
+</button>
+<!-- Option 3 -->
+<button class="quiz-tile w-full min-h-[56px] px-space-md py-space-sm rounded-xl bg-surface hover:bg-surface-container text-left flex items-center justify-between transition-all group shadow-sm" onclick="selectOption(this)">
+<div class="flex items-center gap-space-md">
+<span class="w-8 h-8 rounded-full bg-surface-container group-hover:bg-primary group-hover:text-on-primary text-primary font-label-md text-label-md flex items-center justify-center shrink-0 transition-colors">3</span>
+<span class="font-japanese-body text-japanese-body text-text-primary font-medium">見て</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Bentuk -te</span>
+</button>
+<!-- Option 4 -->
+<button class="quiz-tile w-full min-h-[56px] px-space-md py-space-sm rounded-xl bg-surface hover:bg-surface-container text-left flex items-center justify-between transition-all group shadow-sm" onclick="selectOption(this)">
+<div class="flex items-center gap-space-md">
+<span class="w-8 h-8 rounded-full bg-surface-container group-hover:bg-primary group-hover:text-on-primary text-primary font-label-md text-label-md flex items-center justify-center shrink-0 transition-colors">4</span>
+<span class="font-japanese-body text-japanese-body text-text-primary font-medium">見ます</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-muted">Bentuk sopan (-masu)</span>
+</button>
+</div>
+<!-- Bottom Nav / Pagination Inside Exam -->
+<div class="flex items-center justify-between pt-space-md">
+<button class="h-[44px] px-space-md rounded-xl bg-surface-container-low text-text-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+<span>Sebelumnya</span>
+</button>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-primary ring-2 ring-primary/30"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-container-highest"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-container-highest"></span>
+</div>
+<button class="h-[44px] px-space-md rounded-xl bg-primary text-on-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-primary-hover transition-colors shadow-sm">
+<span>Selanjutnya</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<!-- Submission & Warnings Subsystem -->
+<div class="flex flex-col gap-space-sm pt-space-md">
+<!-- Banner Konfirmasi Pengiriman -->
+<div class="bg-surface-container p-space-md rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">assignment_late</span>
+<p class="font-body-md text-body-md text-text-primary">
+                  Masih ada 2 soal yang belum dijawab. Mau cek kembali atau kirim sekarang?
+                </p>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="h-[44px] px-space-md rounded-xl bg-surface text-text-primary font-label-md text-label-md hover:bg-surface-bright transition-colors shadow-sm">
+                  Kembali ke soal
+                </button>
+<button class="h-[44px] px-space-md rounded-xl bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-hover active:scale-[0.98] transition-all shadow-sm">
+                  Kirim jawaban
+                </button>
+</div>
+</div>
+<!-- Peringatan Waktu Habis Banner -->
+<div class="bg-error-surface text-error p-space-md rounded-xl flex items-center gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[22px] shrink-0">alarm_off</span>
+<span class="font-body-sm text-body-sm font-semibold">
+                Waktu habis. Jawaban yang sudah kamu pilih akan dikirim.
+              </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION: Ringkasan Hasil Simulasi (Demonstrasi Skor & Pembahasan) -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+<span>Analisis Kesiapan Ujian</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-text-primary tracking-tight">Hasil simulasimu</h2>
+<p class="font-body-md text-body-md text-text-muted">
+          Gunakan hasil ini untuk menentukan bagian yang perlu kamu latih sebelum ujian.
+        </p>
+</div>
+<!-- Results Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Score Overview Card (Col 5) -->
+<div class="lg:col-span-5 bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-muted">Status Evaluasi</span>
+<span class="px-space-sm py-0.5 rounded-full bg-success-surface text-success font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check</span> Lulus Target N5
+              </span>
+</div>
+<div class="flex items-baseline gap-space-sm pt-space-xs">
+<span class="font-headline-xl text-[54px] text-primary leading-none tracking-tight">138</span>
+<span class="font-body-lg text-body-lg text-text-muted">/ 180 Poin</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted">Batas minimum kelulusan N5 adalah 80/180 dengan syarat passing mark di setiap seksi terpenuhi.</p>
+</div>
+<!-- Circular Chart Visualization (Inline SVG) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
+<div class="relative w-24 h-24 shrink-0 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="10"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-linecap="round" stroke-width="10"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-label-lg text-label-lg text-text-primary leading-none">76.6%</span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted">Akurasi</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 text-text-primary">
+<span class="font-label-md text-label-md">Performa Tinggi di Sesi 1 &amp; 2</span>
+<span class="font-body-sm text-body-sm text-text-muted">Fokuskan pengasahan audio menyimak untuk menjamin kestabilan skor pada hari H.</span>
+</div>
+</div>
+<!-- Post-Result Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+<button class="flex-1 h-[44px] px-space-md rounded-xl bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-primary-hover active:scale-[0.98] transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span>Lihat pembahasan</span>
+</button>
+<button class="flex-1 h-[44px] px-space-md rounded-xl bg-surface-container text-primary font-label-md text-label-md flex items-center justify-center gap-space-xs hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">replay</span>
+<span>Ulangi soal yang salah</span>
+</button>
+</div>
+</div>
+<!-- Breakdown List per Section (Col 7) -->
+<div class="lg:col-span-7 bg-surface rounded-2xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-md text-headline-md text-text-primary">Rincian per Bagian Ujian</h3>
+<p class="font-body-sm text-body-sm text-text-muted">Nilai representatif berdasarkan bobot resmi standar skor berskala JLPT N5.</p>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Section 1 Item -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs hover:bg-surface-container/60 transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-lg bg-surface flex items-center justify-center text-primary font-japanese-display text-[14px]">語</span>
+<span class="font-label-lg text-label-lg text-text-primary">Kosakata</span>
+</div>
+<div class="flex items-baseline gap-1 text-right">
+<span class="font-label-lg text-label-lg text-primary">Skor N5 setara 48/60</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-text-muted font-body-sm text-body-sm">
+<span>20 dari 25 jawaban benar</span>
+<span class="font-label-sm text-label-sm text-success font-semibold">80% Benar</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden mt-1">
+<div class="bg-primary h-full rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<!-- Section 2 Item -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs hover:bg-surface-container/60 transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-lg bg-surface flex items-center justify-center text-primary font-japanese-display text-[14px]">文</span>
+<span class="font-label-lg text-label-lg text-text-primary">Tata Bahasa dan Membaca</span>
+</div>
+<div class="flex items-baseline gap-1 text-right">
+<span class="font-label-lg text-label-lg text-primary">Skor N5 setara 48/60</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-text-muted font-body-sm text-body-sm">
+<span>24 dari 30 jawaban benar</span>
+<span class="font-label-sm text-label-sm text-success font-semibold">80% Benar</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden mt-1">
+<div class="bg-primary h-full rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<!-- Section 3 Item -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs hover:bg-surface-container/60 transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-lg bg-surface flex items-center justify-center text-primary font-japanese-display text-[14px]">聴</span>
+<span class="font-label-lg text-label-lg text-text-primary">Menyimak</span>
+</div>
+<div class="flex items-baseline gap-1 text-right">
+<span class="font-label-lg text-label-lg text-primary">Skor N5 setara 42/60</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-text-muted font-body-sm text-body-sm">
+<span>16 dari 20 jawaban benar</span>
+<span class="font-label-sm text-label-sm text-success font-semibold">80% Benar</span>
+</div>
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden mt-1">
+<div class="bg-primary h-full rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+<!-- Bottom Tip -->
+<div class="flex items-center gap-space-xs text-text-muted font-body-sm text-body-sm pt-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary">lightbulb</span>
+<span>Rekomendasi latihan harian: Bab 13 - 17 Minna no Nihongo (Bentuk Te dan Keinginan Tai).</span>
+</div>
+</div>
+</div>
+<!-- Preview Card: Transkrip & Pembahasan Detail -->
+<div class="bg-surface rounded-2xl p-space-md lg:p-space-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-1 rounded-lg bg-success-surface text-success font-label-sm text-label-sm font-semibold">
+              Kunci Jawaban Soal #4
+            </span>
+<span class="font-japanese-ruby text-japanese-ruby text-text-muted">Jawaban Benar: Opsi 2 (見)</span>
+</div>
+<button class="h-[36px] px-space-md rounded-lg bg-surface-container text-primary font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-high transition-colors w-fit">
+<span class="material-symbols-outlined text-[16px]">translate</span>
+<span>Buka Terjemahan Lengkap</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase">Analisis Pola Tata Bahasa</span>
+<p class="font-japanese-body text-japanese-body text-text-primary">
+              [Kata Kerja (Bentuk Masu tanpa masu)] + に 行きます
+            </p>
+<p class="font-body-sm text-body-sm text-text-muted leading-relaxed">
+              Pola ini digunakan untuk menyatakan tujuan perpindahan subjek. Kata kerja <ruby>見<rt>み</rt></ruby>ます dihilangkan akhiran <em>~masu</em> menjadi <strong>見 (mi)</strong> sebelum partikel <em>ni ikimasu</em> (pergi untuk menonton).
+            </p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-text-primary uppercase">Arti &amp; Makna Kalimat</span>
+<p class="font-body-md text-body-md text-text-primary font-medium">
+              "Besok saya akan pergi menonton film bersama teman."
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-2 text-text-muted font-body-sm text-body-sm">
+<span class="px-2 py-0.5 rounded bg-surface text-text-primary text-[12px]">あした = Besok</span>
+<span class="px-2 py-0.5 rounded bg-surface text-text-primary text-[12px]">友だち = Teman</span>
+<span class="px-2 py-0.5 rounded bg-surface text-text-primary text-[12px]">えいが = Film</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<script>
+  // Simple state management for interactive simulator micro-interactions
+  let isBookmarked = false;
+  let isAudioPlaying = false;
+
+  function toggleBookmark() {
+    isBookmarked = !isBookmarked;
+    const btn = document.getElementById('bookmarkBtn');
+    const icon = document.getElementById('bmIcon');
+    if (isBookmarked) {
+      btn.classList.remove('bg-surface-container', 'text-primary');
+      btn.classList.add('bg-primary', 'text-on-primary');
+      icon.textContent = 'bookmark';
+    } else {
+      btn.classList.remove('bg-primary', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-primary');
+      icon.textContent = 'bookmark_border';
+    }
+  }
+
+  function toggleAudioTest() {
+    isAudioPlaying = !isAudioPlaying;
+    const icon = document.getElementById('audioIcon');
+    const label = document.getElementById('audioLabel');
+    if (isAudioPlaying) {
+      icon.textContent = 'graphic_eq';
+      label.textContent = 'Memutar suara tes...';
+      setTimeout(() => {
+        if (isAudioPlaying) {
+          isAudioPlaying = false;
+          icon.textContent = 'volume_up';
+          label.textContent = 'Cek audio';
+        }
+      }, 3000);
+    } else {
+      icon.textContent = 'volume_up';
+      label.textContent = 'Cek audio';
+    }
+  }
+
+  function selectOption(selectedEl) {
+    const parent = document.getElementById('quizOptions');
+    const buttons = parent.querySelectorAll('.quiz-tile');
+    buttons.forEach(btn => {
+      btn.classList.remove('bg-surface-container', 'text-primary', 'ring-2', 'ring-primary');
+      btn.classList.add('bg-surface', 'text-text-primary');
+      const badge = btn.querySelector('.quiz-badge');
+      if (badge) badge.remove();
+    });
+
+    selectedEl.classList.remove('bg-surface', 'text-text-primary');
+    selectedEl.classList.add('bg-surface-container', 'text-primary', 'ring-2', 'ring-primary');
+  }
+</script></main></div><nav class="lg:hidden fixed bottom-0 left-0 right-0 h-16 bg-surface/95 backdrop-blur-xl z-50 flex items-center justify-around px-space-xs shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="hari-ini" href="#"><span class="material-symbols-outlined text-[20px]">today</span><span>Hari Ini</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="materi" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Materi</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="latihan" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span>Latihan</span></a><a class="flex flex-col items-center justify-center flex-1 h-full py-1 text-on-surface-variant hover:text-on-surface transition-colors font-label-sm text-label-sm" data-path="progres" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span>Progres</span></a><a aria-current="page" class="flex flex-col items-center justify-center flex-1 h-full py-1 transition-colors bg-surface-container text-primary font-semibold" data-path="simulasi" href="#"><span class="material-symbols-outlined text-[20px]">timer</span><span>Simulasi</span></a></nav></body></html>
